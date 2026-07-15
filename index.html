@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lê Nguyễn Ý Nhi - Website Cá Nhân</title>
+    <style>
+        /* Tông màu dịu nhẹ nhà nghiên cứu lúa */
+        :root {
+            --primary-color: #556B2F; /* Xanh lá lúa đậm nhẹ */
+            --accent-color: #D2B48C; /* Vàng beige của hạt lúa vỏ trấu */
+            --bg-light: #F9F6F0; /* Màu kem sữa dịu mắt */
+            --text-main: #2F4F4F; /* Màu xám lá cây đậm */
+            --border-color: #8FBC8F; /* Viền xanh lúa non */
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        /* Khung ghi chú đầu trang (Header) có nền ảnh bông lúa */
+        header {
+            background: linear-gradient(rgba(85, 107, 47, 0.75), rgba(85, 107, 47, 0.85)), 
+                        url('651504085_2849565308708520_2931081362657711454_n_3.jpg') no-repeat center center;
+            background-size: cover;
+            color: var(--white);
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* Thanh điều hướng (Menu bấm vào mục coi cho dễ) */
+        nav {
+            background-color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-bottom: 2px solid var(--border-color);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 5px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        /* Container chính chứa các mục */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Thiết kế tách riêng từng mục, đóng khung viền từng mục */
+        section {
+            background-color: var(--white);
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Thiết kế hình ảnh hiển thị trọn vẹn */
+        .section-image {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover; /* Giúp ảnh trọn vẹn, không bị méo tỷ lệ */
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Bố cục sở thích chứa nhiều hình */
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hobby-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .hobby-card {
+            border: 1px solid var(--accent-color);
+            border-radius: 6px;
+            padding: 15px;
+            background-color: var(--bg-light);
+        }
+
+        .hobby-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        /* Chi tiết thông tin */
+        .info-group {
+            margin-bottom: 12px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+            padding-left: 5px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        .company-time {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Khung ghi chú đầu trang nền ảnh bông lúa -->
+    <header>
+        <h1>LÊ NGUYỄN Ý NHI</h1>
+        <p>Nghiên Cứu Viên - Viện Lúa Đồng Bằng Sông Cửu Long</p>
+    </header>
+
+    <!-- Thanh menu bấm vào mục coi cho dễ -->
+    <nav>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#hoc-van">Học vấn</a>
+        <a href="#kinh-nghiem">Kinh nghiệm</a>
+        <a href="#chung-chi">Chứng chỉ</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#hoat-dong">Hoạt động</a>
+        <a href="#so-thich">Sở thích</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- MỤC 1: GIỚI THIỆU (ẢNH ÁO DÀI TRẮNG) -->
+        <section id="gioi-thieu">
+            <h2 class="section-title">Thông Tin Liên Hệ & Giới Thiệu</h2>
+            <img class="section-image" src="500990612_2577063785958675_6221298110546019551_n_2.jpg" alt="Ảnh Áo Dài Trắng">
+            <div class="info-group"><span class="info-label">Họ và tên:</span> LÊ NGUYỄN Ý NHI</div>
+            <div class="info-group"><span class="info-label">Ngày sinh:</span> 08/07/1998</div>
+            <div class="info-group"><span class="info-label">Số điện thoại:</span> 0907914659</div>
+            <div class="info-group"><span class="info-label">Email:</span> nhib1604340@gmail.com</div>
+            <div class="info-group"><span class="info-label">Địa chỉ:</span> Ô Môn - Cần Thơ</div>
+        </section>
+
+        <!-- MỤC 2: HỌC VẤN (ẢNH NHẬN BẰNG) -->
+        <section id="hoc-van">
+            <h2 class="section-title">Học Vấn</h2>
+            <img class="section-image" src="486849882_2513339548997766_2135488034200053211_n_4.jpg" alt="Ảnh Nhận Bằng">
+            <div class="info-group"><span class="info-label">Trình độ:</span> KỸ SƯ</div>
+            <div class="info-group"><span class="info-label">Trường đào tạo:</span> Đại Học Cần Thơ</div>
+            <div class="info-group"><span class="info-label">Thời gian học:</span> 05/2016 - 03/2020</div>
+            <div class="info-group"><span class="info-label">Xếp loại:</span> Giỏi 3</div>
+            <div class="info-group"><span class="info-label">Sau đại học:</span> K33-Đại học Cần Thơ</div>
+        </section>
+
+        <!-- MỤC 3: KINH NGHIỆM (ẢNH ĐOÀN VIỆN) -->
+        <section id="kinh-nghiem">
+            <h2 class="section-title">Kinh Nghiệm Làm Việc</h2>
+            <img class="section-image" src="722859721_2936375630027487_6094817368681329068_n_4.jpg" alt="Ảnh Đoàn Viện">
+            
+            <div style="margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px dashed var(--border-color);">
+                <div class="job-title">NGHIÊN CỨU VIÊN</div>
+                <div class="company-time">Viện Lúa Đồng Bằng Sông Cửu Long | 12/2023 - nay</div>
+                <ul>
+                    <li>Nghiên cứu, thực hiện các đề tài dự án về nông nghiệp.</li>
+                    <li>Đề xuất các phương pháp, kỹ thuật mới và thực hiện với quy mô thí nghiệm, mô hình.</li>
+                    <li>Tập huấn chuyển giao công nghệ mới cho nông dân.</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="job-title">NHÂN VIÊN MARKETING THU NGÂN</div>
+                <div class="company-time">CN Liên Hiệp HTX Thương Mại HCM - Co.opmart Bình Thủy | 05/2022 - 04/2023</div>
+                <ul>
+                    <li>Thiết kế, xây dựng kênh bán hàng online, quản lý và theo dõi các chương trình quảng cáo.</li>
+                    <li>Tính tiền ở két, hoàn thiện sổ sách thu chi theo ngày.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MỤC 4: CHỨNG CHỈ (KHÔNG ẢNH) -->
+        <section id="chung-chi">
+            <h2 class="section-title">Chứng Chỉ</h2>
+            <ul>
+                <li>Chứng chỉ Anh văn Vtep: B1</li>
+                <li>Chứng chỉ kế toán doanh nghiệp - khai báo thuế</li>
+                <li>Chứng chỉ ứng dụng tin học cơ bản</li>
+            </ul>
+        </section>
+
+        <!-- MỤC 5: KỸ NĂNG (KHÔNG ẢNH) -->
+        <section id="ky-nang">
+            <h2 class="section-title">Kỹ Năng</h2>
+            <ul>
+                <li>Có khả năng thuyết minh làm việc nhóm.</li>
+                <li>Có thể dịch thuật tài liệu tiếng Anh.</li>
+                <li>Có khả năng sử dụng tiếng Pháp cấp sơ cấp.</li>
+            </ul>
+        </section>
+
+        <!-- MỤC 6: HOẠT ĐỘNG (KHÔNG ẢNH) -->
+        <section id="hoat-dong">
+            <h2 class="section-title">Hoạt Động</h2>
+            <ul>
+                <li>Thành viên đoàn Thanh niên Đoàn khoa, thành viên câu lạc bộ hiến máu đoàn khoa.</li>
+                <li>Là ban cán sự trong suốt quá trình học tập.</li>
+            </ul>
+        </section>
+
+        <!-- MỤC 7: SỞ THÍCH (1 MỤC NHIỀU HÌNH PHÙ HỢP) -->
+        <section id="so-thich">
+            <h2 class="section-title">Sở Thích</h2>
+            <div class="hobby-grid">
+                
+                <!-- Nhánh Vẽ -> ảnh hoa trong giày -->
+                <div class="hobby-card">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px;">Vẽ</h3>
+                    <img class="hobby-image" src="123560366_1343319989333067_1698266061329836228_n_4.jpg" alt="Ảnh Hoa Trong Giày">
+                </div>
+
+                <!-- Nhánh Du lịch -> ảnh 3 người -->
+                <div class="hobby-card">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px;">Du lịch</h3>
+                    <img class="hobby-image" src="500990612_2577063785958675_6221298110546019551_n_2.jpg" alt="Ảnh 3 Người">
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
